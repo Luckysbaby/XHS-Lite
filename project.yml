@@ -1,0 +1,34 @@
+name: XHSLite
+options:
+  bundleIdPrefix: com.luckysbaby
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  XHSLite:
+    type: application
+    platform: iOS
+    sources:
+      - XHSLite
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.luckysbaby.xhslite
+        PRODUCT_NAME: XHSLite
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+      configs:
+        Debug:
+          CODE_SIGN_STYLE: Manual
+        Release:
+          CODE_SIGN_STYLE: Manual
+    info:
+      path: XHSLite/Info.plist
+      properties:
+        CFBundleDisplayName: 小红书轻量版
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
